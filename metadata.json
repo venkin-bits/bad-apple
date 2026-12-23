@@ -1,0 +1,6 @@
+{
+  "name": "Bad Apple ASCII",
+  "description": "Real-time ASCII art recreation of Ado's Bad Apple!! music video with live tuning controls, iconic scene chapters, frame text snapshots, and downloadable Python and HTML code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
